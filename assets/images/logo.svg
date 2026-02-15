@@ -1,0 +1,18 @@
+<svg width="60" height="60" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular background with segments -->
+  <circle cx="60" cy="60" r="55" fill="#FF6B35"/>
+  <path d="M 60 5 A 55 55 0 0 1 115 60 L 60 60 Z" fill="#8B5CF6"/>
+  <path d="M 115 60 A 55 55 0 0 1 60 115 L 60 60 Z" fill="#10B981"/>
+  <path d="M 60 115 A 55 55 0 0 1 5 60 L 60 60 Z" fill="#3B82F6"/>
+  
+  <!-- Shopping bag -->
+  <rect x="35" y="40" width="50" height="45" rx="5" fill="white"/>
+  
+  <!-- Bag handles -->
+  <path d="M 40 45 Q 40 30, 50 30 Q 60 30, 60 45" stroke="black" stroke-width="3" fill="none"/>
+  <path d="M 60 45 Q 60 30, 70 30 Q 80 30, 80 45" stroke="black" stroke-width="3" fill="none"/>
+  
+  <!-- Eyes -->
+  <circle cx="50" cy="55" r="3" fill="black"/>
+  <circle cx="70" cy="55" r="3" fill="black"/>
+</svg>
